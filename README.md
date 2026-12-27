@@ -1,8 +1,8 @@
 <div dir="rtl">
 
-# امیررضا ترکی — Aminreza Torki
+# امین‌رضا ترکی — Aminreza Torki
 
-سلام! این صفحه فهرست پروژه‌های متن‌باز و عمومی منتخب من در گیت‌هاب است؛ بیشتر در حوزه‌های **ابزارهای وب فارسی و آفلاین‌محور (PWA)**، **پروژه‌های تعاملی با Three.js / Web Audio**، **اتوماسیون و سیستم‌های سبک بدون سرور اختصاصی (Google Apps Script / Sheets)** و **ابزارهای پایتون**.
+فهرست برخی پروژه‌های متن‌باز و عمومی‌ام در گیت‌هاب...
 
 [وب‌سایت و پورتفولیو](https://artorki.github.io/artorki/) · [LinkedIn](https://www.linkedin.com/in/artorki) · [Virgool](https://virgool.io/@artorkiiii) · [Telegram](https://t.me/artorki_daily) · [Instagram](https://instagram.com/artorki_creative) · [Pinterest](https://pinterest.com/artorki_creative)
 
